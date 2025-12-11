@@ -1,0 +1,9 @@
+{
+  "name": "mod-03-report",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "report": "node src/report.js"
+  },
+  "description": "Generador de reportes modulares de ventas/gastos"
+}
